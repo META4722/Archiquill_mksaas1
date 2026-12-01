@@ -1,0 +1,44 @@
+---
+title: An AI Exterior Rendering Prompt Checklist Before You Generate
+description: Use this AI exterior rendering prompt checklist to separate requested edits from features to preserve and catch conflicting instructions before uploading.
+date: '2026-12-01'
+author: archiquill
+published: true
+categories:
+  - Architectural Rendering
+  - AI Workflow
+image: /images/archi/design-freedom-sketch.jpg
+---
+
+This AI exterior rendering prompt checklist helps you catch contradictory instructions before generating. Read your prompt once for the edit you want and once for the parts that must stay fixed. If you ask for a street-level view and also ask to keep the angle of an elevated reference, decide which instruction matters for this run.
+
+![Elevated three-quarter view of a grayscale house showing the pitched roof and front and side window openings](/images/archi/design-freedom-sketch.jpg)
+
+Use the existing grayscale view above to practice naming features precisely. It shows why “keep the camera angle” is clearer when the intended view already appears in your upload.
+
+## Sort each instruction before uploading
+
+| If your prompt says | Make the instruction more precise |
+| --- | --- |
+| “Make the facade more modern” | Name one edit, such as replacing the horizontal cladding with light stucco. |
+| “Keep the design” | Name the pitched roof, the two separate middle-floor front windows, and the existing camera angle. |
+| “Use dramatic evening light and clear midday sun” | Choose one time of day. If you want both, run separate versions from the same source. |
+| “Make the windows bigger and keep all openings fixed” | Decide whether the run is about a new window layout or a material study. For a new layout, upload a sketch with the proposed openings. |
+
+A useful format is **change one thing, name the surface or area, then list two or three features to preserve**. For example, “Apply pale stucco to the main walls. Keep the pitched roof, front window openings, and camera angle from the uploaded view.”
+
+## Check one change per run
+
+Sign in to [AI Exterior Design](/ai-exterior-design), choose **Image to Image**, and upload the reference. The signed-in generation route defaults to **Gemini 2.5 Flash Image (Nano Banana)** in the current configuration.
+
+Compare the output with your upload before changing the prompt. If only the finish is wrong, rerun from the same source and rewrite the finish sentence. If the output also moves the windows, make their positions clearer in the source and name the ones that shifted. For a complete material comparison, use the [same-view facade workflow](/blog/ai-facade-material-comparison).
+
+## FAQ
+
+### How specific should a prompt be about parts to preserve?
+
+Name details you can verify in the output. “Two separate middle-floor windows on the front wall” gives you a clearer check than “keep the design.”
+
+### Should I put several options in one architectural render prompt?
+
+Run each option separately when you want comparable images. Reuse the same source and edit only the sentence describing the option.

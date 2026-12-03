@@ -1,0 +1,43 @@
+---
+title: How to Turn a Daytime Render Into a Dusk Render With AI
+description: Turn a daytime render into a dusk render with AI. Keep the camera and facade fixed while testing blue-hour light and a subtle interior glow.
+date: '2026-11-29'
+author: archiquill
+published: true
+categories:
+  - Architectural Rendering
+  - AI Workflow
+image: /images/blog/ai-exterior-day-to-dusk.jpg
+---
+
+To turn a daytime render into a dusk render with AI, start with an exterior view whose geometry and materials you already like. Ask for blue-hour ambient light and a restrained glow behind existing glass. This gives you a second lighting option you can compare with the original view.
+
+![Sunlit hillside house with timber cladding and two separate middle-floor windows](/images/archi/design-freedom-render.jpg)
+
+ImageGen used the daylight image above to create the dusk version below. The camera, roof silhouette, and middle-floor openings look similar. The dark ground-floor opening on the right reads as illuminated glazing in the dusk version, an example of how relighting can also change an opening.
+
+![Hillside house at blue hour with warm window light and a visible roof silhouette](/images/blog/ai-exterior-day-to-dusk.jpg)
+
+## Start from a finished daylight view
+
+Choose a render with visible window frames, roof edges, and entrance. Save a copy of that image for each retry. In [AI Exterior Design](/ai-exterior-design), sign in and upload it in **Image to Image** mode. ArchiQuill's signed-in generation route currently defaults to **Gemini 2.5 Flash Image (Nano Banana)**.
+
+## Describe where the light should come from
+
+Name the time of day, the color of the ambient light, and where any interior lighting should show through. Keep the requested lighting changes brief so the instruction to preserve the building is easy to identify.
+
+> Relight the uploaded exterior at early blue hour. Use a cool sky and soft ambient light. Add a gentle warm glow behind the existing glazing. Keep the camera, roof, window positions, facade materials, and landscaping from the reference. Keep the entrance visible.
+
+## Check the roof, windows, and entrance first
+
+Compare both images at the same size. Look at the eaves against the sky and count the middle-floor window openings. Then check whether the entrance path is still readable. If the path disappears, regenerate from the daylight image and ask for a brighter blue-hour sky and slightly more ambient light on the ground. If the finish changes, name the existing cladding and request that it be preserved. To test different finishes separately, see the [facade material comparison](/blog/ai-facade-material-comparison).
+
+## FAQ
+
+### What if AI adds new lights to the exterior?
+
+Rerun from the daylight source and specify that the warm light should come only from behind the existing glazing. Mention any fixtures that should stay off.
+
+### Can this render predict how bright the entrance will be?
+
+Use it to compare visual mood. Assess actual visibility with the lighting layout and photometric data for the specified fixtures.

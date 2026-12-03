@@ -1,0 +1,47 @@
+---
+title: How to Choose a Reference Image for AI Exterior Rendering
+description: Choose a reference image for AI exterior rendering based on what must stay fixed. Use a site photo, a sketch, or a grayscale model view.
+date: '2026-11-30'
+author: archiquill
+published: true
+categories:
+  - Architectural Rendering
+  - AI Workflow
+image: /images/archi/design-freedom-sketch.jpg
+---
+
+A good reference image for AI exterior rendering makes the parts you want to keep easy to see. Start with a site photo if you need to preserve an existing house. Use a sketch if you're exploring the building shape, or a grayscale model view if the roof, openings, and camera are already set.
+
+![Grayscale house model showing the roof silhouette, front window openings, and side wall from a three-quarter view](/images/archi/design-freedom-sketch.jpg)
+
+This model view shows two walls and the roof in one frame. It gives you several points to check after generation. The foreground trees partly cover the ground floor. For a test focused on that level, export the same view with those trees hidden.
+
+## Match the source to the change you want
+
+| Source | Use it when | What to check before upload |
+| --- | --- | --- |
+| Site photo | You want to try a new finish on an existing building | The target wall and its edges are visible. Cars or branches leave enough of the entrance in view. |
+| Concept sketch | You want to explore the massing, roof, or opening rhythm | The outline is clear and the main openings are easy to distinguish from annotations. |
+| Grayscale model view | You want materials or lighting on a settled design | The roof edge, window openings, and the wall between adjacent windows read at upload size. |
+
+If you want to compare existing siding with a proposed finish, use the original house photo for both versions. If the proposal changes the wall shape or adds an extension, use a sketch or model view that already shows that change.
+
+## Make one quick check before generating
+
+Open your source at roughly the size it will appear in the upload preview. Pick three details to verify later, such as the roof edge, the pier between two windows, and the entrance position. If one detail disappears in the preview, choose a better angle or re-export the view with clearer edges.
+
+Then sign in to [AI Exterior Design](/ai-exterior-design), select **Image to Image**, and upload the source. The signed-in route defaults to **Gemini 2.5 Flash Image (Nano Banana)** in the current configuration. State the change you want and name the three features that should stay fixed.
+
+## Use the result to decide what to retry
+
+Compare the first render with the upload before judging the materials. If a window disappears where a tree covered it, try a clearer source of the same wall. If the windows are intact and only the cladding looks wrong, reuse the original upload and tighten the material description. The [facade material comparison](/blog/ai-facade-material-comparison) shows how to run several finish options from the same view.
+
+## FAQ
+
+### Can I use a SketchUp screenshot for AI exterior rendering?
+
+Yes. Export an image from the viewport with a clean background and clear opening edges. Keep dimensions and interface controls outside the crop.
+
+### Should I crop my house photo before uploading it?
+
+Crop distracting foreground or empty sky if necessary. Keep the full roofline and enough of the adjacent wall to show where the target facade sits.

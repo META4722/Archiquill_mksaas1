@@ -1,0 +1,47 @@
+---
+title: How to Crop a Reference Image for AI Exterior Rendering
+description: Learn how to crop a reference image for AI exterior rendering while keeping the roof, facade corners, and ground contact visible.
+date: '2026-12-02'
+author: archiquill
+published: true
+categories:
+  - Architectural Rendering
+  - AI Workflow
+image: /images/blog/crop-reference-ai-exterior.jpg
+---
+
+When you crop a reference image for AI exterior rendering, leave room around the parts that define the building. For a whole-house view, keep the complete roofline, the visible wall corners, and the point where the building meets the ground. Start by trimming empty sky or unused foreground.
+
+![Original grayscale house with the full roof and perimeter walls visible](/images/archi/design-freedom-sketch.jpg)
+
+![Timber-clad output from a similar elevated angle, with the roof and perimeter walls inside the frame](/images/blog/crop-reference-ai-exterior.jpg)
+
+ImageGen used the full-frame grayscale image above. The render kept a similar elevated view, the roof silhouette, and the two separate middle-floor front windows. It also added visible interior furniture and changed the planting and glazing details. This pair illustrates what a full-frame reference leaves available for comparison.
+
+## Choose the crop for the intended output
+
+| Intended output | What to retain in the input |
+| --- | --- |
+| Whole-house render | Full roof silhouette, outermost corners, and the visible ground line |
+| Facade close-up | Target surface, one adjacent wall edge, and an opening for scale |
+| Square cover image | Generate from the wider source, then crop the result around the subject |
+
+If a close-up needs detail on the eaves or window trim, make sure the entire junction fits in the source. Cutting through that junction removes the geometry you need to compare later.
+
+## Generate from the wider view and check the edges
+
+Sign in to [AI Exterior Design](/ai-exterior-design), select **Image to Image**, and upload the crop. The signed-in route defaults to **Gemini 2.5 Flash Image (Nano Banana)** in the current configuration.
+
+> Keep the uploaded viewpoint and show the full roof, both visible walls, and the ground line. Apply pale timber cladding in soft daylight.
+
+Check the four borders before judging the finish. If an eave or corner disappears, retry from the wider original and request more space around that edge. If the framing works and only the finish is wrong, reuse the same crop and adjust the material sentence. For examples of isolating that change, see the [facade material comparison](/blog/ai-facade-material-comparison).
+
+## FAQ
+
+### How much space should I leave around the roof?
+
+Leave enough background to see the ridge and the ends of the eaves at preview size. The required margin depends on the angle and final aspect ratio.
+
+### Can I crop a wide render to a square after generation?
+
+Yes. Check the square framing at its intended display size. If it clips an essential corner, try a wider composition so the building fits the square.

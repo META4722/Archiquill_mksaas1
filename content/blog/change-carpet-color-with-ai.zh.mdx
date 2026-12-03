@@ -1,0 +1,39 @@
+---
+title: AI 地毯换色怎么做？用同一张客厅照片对比
+description: 用客厅照片做 AI 地毯换色，对比深绿与灰蓝地毯，检查沙发布料、壁炉瓷砖和家具阴影是否跟着变化。
+date: '2026-12-03'
+author: archiquill
+published: true
+categories:
+  - AI 工作流
+  - 设计可视化
+image: /images/blog/ai-carpet-color-after.jpg
+---
+
+做 AI 地毯换色时，选一张能看见家具脚和至少一段墙边的客厅照片。换色后，这些位置能帮你判断颜色有没有溢到其他表面。这个案例的深绿地毯和沙发条纹都有绿色，所以提示词需要用位置说明要改的是哪一块。
+
+![原始客厅照片，条纹沙发和茶几下方铺有深绿色地毯](/images/blog/ai-carpet-color-before.jpg)
+
+![换色后的客厅，原有家具周围的地毯呈低饱和度灰蓝色](/images/blog/ai-carpet-color-after.jpg)
+
+第一张是 Adele Berenstein 拍摄的照片，已缩小尺寸。第二张由 ImageGen 根据原图把地毯改成灰蓝色。两图机位及主要家具摆位相近，沙发布面与地毯纹理有轻微变化。 [原图](https://commons.wikimedia.org/wiki/File:Living_room_area.jpg) · [CC BY 2.0 许可证](https://creativecommons.org/licenses/by/2.0/)
+
+## 用家具的位置说明要改哪块地毯
+
+登录 [AI 室内设计](/zh/ai-interior-design)，选**图生图**并上传原始客厅照片。按当前仓库配置，登录后的默认生图模型是 **Gemini 2.5 Flash Image（Nano Banana）**。
+
+> 只把沙发、茶几和电视柜下方的满铺地毯换成低饱和度的灰蓝色。保留地毯的小纹样和家具下方的阴影。保留条纹沙发布料、壁炉瓷砖和原拍摄角度。
+
+## 挑图时先检查换色边界
+
+先看沙发底边、茶几腿和壁炉瓷砖旁边。如果沙发跟着变蓝，回到原图重试，在提示词里点名保留条纹布料。如果只有地毯颜色太亮，就把目标色改为更深、更低饱和度的灰蓝。每轮只改一条要求，方便判断哪句起了作用。可以参考 [AI 建筑效果图提示词检查清单](/zh/blog/ai-exterior-render-prompt-checklist) 的写法。
+
+## 常见问题
+
+### 怎么比较两种地毯颜色？
+
+用同一张客厅原图分别生成，每次只替换目标颜色，再把两张图按相同大小并排比较。
+
+### 能根据效果图直接定地毯色号吗？
+
+效果图适合缩小挑选范围。下单前，把实物小样放在客厅里，分别看自然光和晚间照明下的颜色。

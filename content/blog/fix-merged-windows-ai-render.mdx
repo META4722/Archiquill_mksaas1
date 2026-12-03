@@ -1,0 +1,39 @@
+---
+title: How to Fix Merged Windows in an AI Render
+description: Fix merged windows in an AI render by restoring the wall between openings in your source image, then rerunning with a focused prompt.
+date: '2026-11-28'
+author: archiquill
+published: true
+categories:
+  - Architectural Rendering
+  - AI Workflow
+image: /images/blog/fix-merged-windows-ai-render.jpg
+---
+
+To fix merged windows in an AI render, start by checking the wall between the two openings in your source image. If that strip is faint, shaded, or hidden by a tree, strengthen it in the original view and run the render again. A window mullion can divide the glass visually while leaving the wall pier missing.
+
+![Two renders of the same house, with a single wide opening at left and two windows separated by a wall pier at right](/images/blog/fix-merged-windows-ai-render.jpg)
+
+ImageGen made both examples from the same [original grayscale model](/images/archi/design-freedom-sketch.jpg). The left panel deliberately merges two middle-floor windows. The right restores the wall pier while keeping a similar viewpoint and roof silhouette. Glazing reflections differ slightly across the panels.
+
+## Check the source before changing the prompt
+
+Zoom in on the original image at the size you plan to upload. Can you trace both window outlines and the solid wall between them? If the pier blends into the glazing, re-export the same view with visible edges and slightly darker window faces. Hide any foreground object that covers the opening if you can. Keep enough of the roof and adjacent wall in frame to establish where the windows belong.
+
+## Rerun from the original view
+
+Sign in to [AI Exterior Design](/ai-exterior-design), choose **Image to Image**, and upload the clearer source. The signed-in route defaults to **Gemini 2.5 Flash Image (Nano Banana)** in the current configuration. Keep your material and lighting instructions and add one sentence about the affected opening.
+
+> Keep two separate windows on the middle floor of the front facade. Preserve the solid wall pier between them from the reference. Keep the opening positions, roof outline, and camera angle. Apply light stucco under soft daylight.
+
+Generate another version from the source. Compare both results at the same scale, checking the wall pier first, then the side window and roof edge. If the only change is a glass divider where the wall should be, make the pier more distinct in the input before trying again. Once the openings read correctly, use the same source to [compare facade materials](/blog/ai-facade-material-comparison).
+
+## FAQ
+
+### Why does my AI render turn two windows into one?
+
+A low-contrast wall strip can look like part of a larger opening. Check how legible the separation is in the upload, then describe it as a solid wall pier.
+
+### Should I upload the incorrect render for the retry?
+
+Use the original model view when the render has already lost the wall pier. It gives the model a clearer reference for the geometry you want.

@@ -1,0 +1,43 @@
+---
+title: How to Keep an AI Render Version Log
+description: Keep an AI render version log with the source, prompt, output, and review notes so you can revisit an earlier design direction.
+date: '2026-12-05'
+author: archiquill
+published: true
+categories:
+  - AI Workflow
+  - Design Visualization
+image: /images/blog/courtyard-reference-photo.jpg
+---
+
+An AI render version log helps you return to a promising design after several rounds of edits. Save the exact upload, the full prompt, and the output together. Add one sentence about what you changed and another about what you would keep. Even if a retry varies, you can recover the instructions and the image you liked.
+
+## Give the input and every result an ID
+
+Start with your overview photo and call it `courtyard-source-01.jpg`. If you take a wider photo later, save it as `source-02`. Name each output by version. When one version becomes the input for another, note its filename in the source column.
+
+![Original illustration of a narrow courtyard, with a paved route running from the doorway to a timber gate](/images/blog/courtyard-reference-photo.jpg)
+
+This fictional courtyard input was generated with ImageGen for the [courtyard photography guide](/blog/photograph-courtyard-for-ai-garden-design). The rows below are example notes you could use when working on that scene.
+
+| Version | Input | Change to try | What to check |
+| --- | --- | --- | --- |
+| 01 | Source 01 | Plant along the left wall | Keep the route from the door to the gate clear |
+| 02 | Source 01 | Use shorter plants along the same wall | Check whether the lower planting still defines the edge |
+| 03 | Output 02 | Change the paving tone | Check whether the planting and gate stay in place |
+
+## Save a good result before the next retry
+
+In [AI Garden Design](/ai-garden-design), upload your selected input in image-to-image mode. The signed-in generation route defaults to **Gemini 2.5 Flash Image (Nano Banana)** in the repository configuration. Record the tool and, when known, the model along with the full prompt.
+
+If version 02 keeps the path clear and version 03 moves the gate, save version 02 as the current pick. To retry the paving edit, start with version 02 again and name the paving surface specifically. Compare the gate frame and paving edges at the same display size before evaluating color.
+
+## FAQ
+
+### Should I save prompts for rejected renders?
+
+Keep the prompt and a brief note when a failure teaches you something. For example, “plant along both sides” can explain why the clear route narrowed.
+
+### Will the same prompt reproduce the exact same render?
+
+Outputs can vary. Save the actual render you want to recover and use the log to understand how you reached it.
